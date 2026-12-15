@@ -1,0 +1,17 @@
+{
+  "name": "전임노트 - 전화임장 기록",
+  "short_name": "전임노트",
+  "description": "전화임장 스크립트, 10초 기록, 임장 양식 원클릭 복사",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8fafc",
+  "theme_color": "#172554",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

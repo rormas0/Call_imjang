@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Pretendard', 'Noto Sans KR', 'Malgun Gothic', sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  background: #e2e8f0;
+}
+input, select, textarea { font-size: 16px; } /* iOS 확대 방지 */
+.pb-safe { padding-bottom: env(safe-area-inset-bottom); }
